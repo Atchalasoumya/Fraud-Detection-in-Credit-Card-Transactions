@@ -1,4 +1,4 @@
-# Credit Card Fraud Detection
+# Fraud Detection in Credit Card Transactions
 
 ## Project Overview
 
